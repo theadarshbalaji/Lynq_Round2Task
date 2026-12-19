@@ -2,9 +2,11 @@
 from pypdf import PdfReader
 from collections import Counter
 import re
+import sys
 
 #Load PDF
-reader = PdfReader("timetable.pdf")
+pdf_path = sys.argv[1] if len(sys.argv) > 1 else "timetable.pdf"
+reader = PdfReader(pdf_path)
 
 #1.Page count
 print("PDF Analysis Report")
@@ -14,7 +16,7 @@ print(f"Total pages: {len(reader.pages)}")
 #2.Metadata
 print("\nPDF Metadata")
 meta = reader.metadata
-for key, value in meta.items():
+for key, value in (meta or {}).items():
     print(f"{key}: {value}")
 
 #3.Search for a keyword

@@ -1,11 +1,15 @@
-from fastmcp import FastMCP, Client  # Import FastMCP for creating the server
+import os  # Read the API key from the environment
+from fastmcp import FastMCP  # Import FastMCP for creating the server
 import requests  # Used to make HTTP requests to OpenWeather API
 
 # Create an instance of FastMCP server and give it a name
 mcp = FastMCP(name="WeatherServer")
 
-# Your OpenWeather API key (replace with your actual key if needed)
-API_KEY = "f7a5a107de9ea066797fd94dbcd4b042"
+# OpenWeather API key, read from the environment (never commit keys)
+#   export OPENWEATHER_API_KEY=your_key
+API_KEY = os.environ.get("OPENWEATHER_API_KEY")
+if not API_KEY:
+    raise SystemExit("Set the OPENWEATHER_API_KEY environment variable first.")
 
 # Define and register a tool using the @mcp.tool() decorator
 # This function can now be called remotely by MCP clients

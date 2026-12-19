@@ -43,7 +43,7 @@ async def main():
                 result = await client.call_tool("get_weather", {"city": city})
 
                 # Display the result returned by the server
-                print(f"AI: According to the weather API, {result.data}")
+                print(f"AI: {result.data}")
 
             except Exception as e:
                 # Print any error that occurs during the API/tool call
