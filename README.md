@@ -2,10 +2,10 @@
 
 <img src="assets/banner.svg" alt="Weather MCP, PDF analyzer and LLM demo" width="100%"/>
 
-![Python](https://img.shields.io/badge/Python-3.10%2B-3776ab?style=flat-square&logo=python&logoColor=white)
-![MCP](https://img.shields.io/badge/MCP-FastMCP-00a888?style=flat-square)
-![OpenWeather](https://img.shields.io/badge/API-OpenWeather-eb6e4b?style=flat-square)
-![OpenAI](https://img.shields.io/badge/LLM-OpenAI-412991?style=flat-square&logo=openai&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3.10%2B-0284c7?style=flat-square&logo=python&logoColor=white)
+![MCP](https://img.shields.io/badge/MCP-FastMCP-0c4a6e?style=flat-square)
+![OpenWeather](https://img.shields.io/badge/API-OpenWeather-0ea5e9?style=flat-square)
+![OpenAI](https://img.shields.io/badge/LLM-OpenAI-ca8a04?style=flat-square&logo=openai&logoColor=white)
 
 </div>
 
