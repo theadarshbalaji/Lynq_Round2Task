@@ -1,13 +1,8 @@
-<div align="center">
+# Weather MCP Server & Tools
 
-<img src="assets/banner.svg" alt="Weather MCP, PDF analyzer and LLM demo" width="100%"/>
+**A Model Context Protocol server that gives an LLM live weather, plus a chat client, a PDF analyzer and a minimal OpenAI call.**
 
-![Python](https://img.shields.io/badge/Python-3.10%2B-0284c7?style=flat-square&logo=python&logoColor=white)
-![MCP](https://img.shields.io/badge/MCP-FastMCP-0c4a6e?style=flat-square)
-![OpenWeather](https://img.shields.io/badge/API-OpenWeather-0ea5e9?style=flat-square)
-![OpenAI](https://img.shields.io/badge/LLM-OpenAI-ca8a04?style=flat-square&logo=openai&logoColor=white)
-
-</div>
+`Python 3.10+` `FastMCP` `OpenWeather API` `OpenAI`
 
 Three small tools built for the Lynq round-2 task:
 
