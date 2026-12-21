@@ -8,10 +8,10 @@ Three small tools built for the Lynq round-2 task:
 
 | Tool | File | What it does |
 |---|---|---|
-| 🌦️ **Weather MCP server** | `weather_mcp.py` | Exposes a `get_weather(city)` tool over the Model Context Protocol, backed by the OpenWeather API |
-| 💬 **Weather chat client** | `client_agent.py` | Interactive chat that finds the city in your question and calls the MCP tool |
-| 📄 **PDF analyzer** | `pdf_reader.py` | Page count, metadata, keyword search, text stats, character frequency and instructor mentions |
-| 🤖 **LLM call** | `llm_call.py` | Minimal OpenAI chat completion |
+| Weather MCP server | `weather_mcp.py` | Exposes a `get_weather(city)` tool over the Model Context Protocol, backed by the OpenWeather API |
+| Weather chat client | `client_agent.py` | Interactive chat that finds the city in your question and calls the MCP tool |
+| PDF analyzer | `pdf_reader.py` | Page count, metadata, keyword search, text stats, character frequency and instructor mentions |
+| LLM call | `llm_call.py` | Minimal OpenAI chat completion |
 
 ## How the weather tool works
 
